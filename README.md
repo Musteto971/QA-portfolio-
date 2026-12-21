@@ -1,0 +1,27 @@
+# QA Portfolio
+
+Daily QA practice projects covering **manual testing**, **API testing**, and **test automation with JavaScript + Playwright**.
+
+A new project is added every day. Each project includes test documentation, test cases, and — where applicable — automated tests that can be run locally.
+
+## Projects
+
+| Day | Project | Type | Highlights |
+| --- | --- | --- | --- |
+| 01 | [Login Testing](projects/day-01-login-testing/) | Manual + Automation | Test cases, bug report example, Playwright login tests |
+
+## Tech Stack
+
+- Manual testing: test cases, bug reports, exploratory testing
+- API testing: Postman
+- Automation: JavaScript, Playwright
+- Version control: Git & GitHub
+
+## Repository Structure
+
+```text
+projects/
+  day-01-login-testing/
+    manual/       # test cases and bug reports
+    automation/   # Playwright tests
+```
