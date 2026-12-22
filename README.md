@@ -9,6 +9,7 @@ A new project is added every day. Each project includes test documentation, test
 | Day | Project | Type | Highlights |
 | --- | --- | --- | --- |
 | 01 | [Login Testing](projects/day-01-login-testing/) | Manual + Automation | Test cases, bug report example, Playwright login tests |
+| 02 | [API Testing — JSONPlaceholder](projects/day-02-api-testing-jsonplaceholder/) | API + Automation | Postman collection with assertions, API test cases, Playwright API tests |
 
 ## Tech Stack
 
@@ -24,4 +25,8 @@ projects/
   day-01-login-testing/
     manual/       # test cases and bug reports
     automation/   # Playwright tests
+  day-02-api-testing-jsonplaceholder/
+    manual/       # API test cases
+    postman/      # Postman collection and environment
+    automation/   # Playwright API tests
 ```
