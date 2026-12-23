@@ -1,0 +1,15 @@
+{
+  "name": "day-03-shopping-cart-testing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright shopping cart tests for SauceDemo",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}

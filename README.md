@@ -10,6 +10,7 @@ A new project is added every day. Each project includes test documentation, test
 | --- | --- | --- | --- |
 | 01 | [Login Testing](projects/day-01-login-testing/) | Manual + Automation | Test cases, bug report example, Playwright login tests |
 | 02 | [API Testing — JSONPlaceholder](projects/day-02-api-testing-jsonplaceholder/) | API + Automation | Postman collection with assertions, API test cases, Playwright API tests |
+| 03 | [Shopping Cart Testing](projects/day-03-shopping-cart-testing/) | Manual + Automation | 12 cart test cases, Playwright cart tests with data-test selectors |
 
 ## Tech Stack
 
@@ -29,4 +30,7 @@ projects/
     manual/       # API test cases
     postman/      # Postman collection and environment
     automation/   # Playwright API tests
+  day-03-shopping-cart-testing/
+    manual/       # cart test cases
+    automation/   # Playwright cart tests
 ```
