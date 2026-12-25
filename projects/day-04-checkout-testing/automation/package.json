@@ -1,0 +1,1 @@
+{"description":"Playwright checkout tests for SauceDemo","devDependencies":{"@playwright/test":"^1.49.0"},"name":"day-04-checkout-testing","private":true,"scripts":{"report":"playwright show-report","test":"playwright test","test:headed":"playwright test --headed","test:ui":"playwright test --ui"},"version":"1.0.0"}
