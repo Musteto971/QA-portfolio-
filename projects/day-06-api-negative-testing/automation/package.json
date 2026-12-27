@@ -1,0 +1,1 @@
+{"description":"Playwright API negative tests for JSONPlaceholder (no browser required)","devDependencies":{"@playwright/test":"^1.49.0"},"name":"day-06-api-negative-testing","private":true,"scripts":{"report":"playwright show-report","test":"playwright test","test:list":"playwright test --list"},"version":"1.0.0"}
