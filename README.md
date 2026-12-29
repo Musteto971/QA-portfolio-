@@ -14,6 +14,7 @@ A new project is added every day. Each project includes test documentation, test
 | 04 | [Checkout Testing](projects/day-04-checkout-testing/) | Manual + Automation | 14 checkout test cases, form validation, totals with 8% tax, Playwright checkout tests |
 | 05 | [Form Validation Testing](projects/day-05-form-validation-testing/) | Manual + Automation | 12 form validation test cases, negative testing, Playwright tests on The Internet |
 | 06 | [API Negative Testing](projects/day-06-api-negative-testing/) | API + Automation | 14 negative API test cases, validation-gap findings, Postman collection, Playwright API tests |
+| 07 | [Exploratory Testing](projects/day-07-exploratory-testing/) | Manual + Automation | Session charter, bug hunt notes, 3 bug reports, Playwright regression tests |
 
 ## Tech Stack
 
@@ -46,4 +47,7 @@ projects/
     manual/       # negative API test cases and findings
     postman/      # Postman collection
     automation/   # Playwright API tests
+  day-07-exploratory-testing/
+    manual/       # exploratory charter, session notes, bug reports
+    automation/   # Playwright regression tests
 ```
