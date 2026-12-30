@@ -1,0 +1,1 @@
+{"description":"Playwright tests for product sorting on the SauceDemo inventory page","devDependencies":{"@playwright/test":"^1.49.0"},"name":"day-08-product-sorting-testing","private":true,"scripts":{"report":"playwright show-report","test":"playwright test","test:headed":"playwright test --headed","test:ui":"playwright test --ui"},"version":"1.0.0"}

@@ -15,6 +15,7 @@ A new project is added every day. Each project includes test documentation, test
 | 05 | [Form Validation Testing](projects/day-05-form-validation-testing/) | Manual + Automation | 12 form validation test cases, negative testing, Playwright tests on The Internet |
 | 06 | [API Negative Testing](projects/day-06-api-negative-testing/) | API + Automation | 14 negative API test cases, validation-gap findings, Postman collection, Playwright API tests |
 | 07 | [Exploratory Testing](projects/day-07-exploratory-testing/) | Manual + Automation | Session charter, bug hunt notes, 3 bug reports, Playwright regression tests |
+| 08 | [Product Sorting Testing](projects/day-08-product-sorting-testing/) | Manual + Automation | 12 sorting test cases, name/price order checks, Playwright sorting tests |
 
 ## Tech Stack
 
@@ -50,4 +51,7 @@ projects/
   day-07-exploratory-testing/
     manual/       # exploratory charter, session notes, bug reports
     automation/   # Playwright regression tests
+  day-08-product-sorting-testing/
+    manual/       # sorting test cases
+    automation/   # Playwright sorting tests
 ```
