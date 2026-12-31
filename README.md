@@ -16,6 +16,7 @@ A new project is added every day. Each project includes test documentation, test
 | 06 | [API Negative Testing](projects/day-06-api-negative-testing/) | API + Automation | 14 negative API test cases, validation-gap findings, Postman collection, Playwright API tests |
 | 07 | [Exploratory Testing](projects/day-07-exploratory-testing/) | Manual + Automation | Session charter, bug hunt notes, 3 bug reports, Playwright regression tests |
 | 08 | [Product Sorting Testing](projects/day-08-product-sorting-testing/) | Manual + Automation | 12 sorting test cases, name/price order checks, Playwright sorting tests |
+| 09 | [Accessibility Testing](projects/day-09-accessibility-testing/) | Manual + Automation | 12 accessibility test cases, WCAG findings, Playwright role-based checks |
 
 ## Tech Stack
 
@@ -54,4 +55,7 @@ projects/
   day-08-product-sorting-testing/
     manual/       # sorting test cases
     automation/   # Playwright sorting tests
+  day-09-accessibility-testing/
+    manual/       # accessibility test cases and findings
+    automation/   # Playwright accessibility checks
 ```
