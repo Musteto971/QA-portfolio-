@@ -17,6 +17,7 @@ A new project is added every day. Each project includes test documentation, test
 | 07 | [Exploratory Testing](projects/day-07-exploratory-testing/) | Manual + Automation | Session charter, bug hunt notes, 3 bug reports, Playwright regression tests |
 | 08 | [Product Sorting Testing](projects/day-08-product-sorting-testing/) | Manual + Automation | 12 sorting test cases, name/price order checks, Playwright sorting tests |
 | 09 | [Accessibility Testing](projects/day-09-accessibility-testing/) | Manual + Automation | 12 accessibility test cases, WCAG findings, Playwright role-based checks |
+| 10 | [File Upload & Download Testing](projects/day-10-file-upload-download-testing/) | Manual + Automation | 12 upload/download test cases, Playwright setInputFiles and download checks |
 
 ## Tech Stack
 
@@ -58,4 +59,7 @@ projects/
   day-09-accessibility-testing/
     manual/       # accessibility test cases and findings
     automation/   # Playwright accessibility checks
+  day-10-file-upload-download-testing/
+    manual/       # upload/download test cases
+    automation/   # Playwright upload and download tests
 ```

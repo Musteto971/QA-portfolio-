@@ -1,0 +1,1 @@
+{"description":"Playwright file upload and download tests for The Internet practice site","devDependencies":{"@playwright/test":"^1.49.0"},"name":"day-10-file-upload-download-testing","private":true,"scripts":{"report":"playwright show-report","test":"playwright test","test:headed":"playwright test --headed","test:ui":"playwright test --ui"},"version":"1.0.0"}
